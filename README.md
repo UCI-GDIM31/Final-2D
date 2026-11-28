@@ -1,7 +1,9 @@
 # GDIM 31 Final: 2D
 ## Devlogs
 ### Milestone 1
-TODO.
+1. A difficult challenge I find is that my player character keep spin around the world when they move. The solve that I found is to lock the z axis on the rigibody 2d. Another problem that have is to make the character to do the jump animation due it not playing. The key solve is that in the player script inside of update I put in it own area with the condition that it is not grounded so any time on the air would play jump animation.
+
+   When kicking the items I often find that player character got fly over that would lead to the trigger for the require item to not get market. the solve that find is how the rigibody interactive with one another that lead me to confuse with the use of the player and items rigibody that by that lead to the opposite effects so go into the code switch around the means to correct places. The final error was that of the ui of the check list that often lead to not checking the items to not being in the right spot. the solve to this problem is to use a prefab that get connect to the game controller to to put the require item to the ui and put the require item put them into a list that when it is kick.  
 
 ### Milestone 2
 TODO.

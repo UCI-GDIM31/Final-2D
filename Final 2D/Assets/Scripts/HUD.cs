@@ -49,15 +49,15 @@ public class HUD : MonoBehaviour
     }
 
     // ------------------------------------------------------------------------
-    public void UpdatePointsText (int commonPoints, int uncommonPoints, int rarePoints)
-    {
-        // Update all of the text.
- // Avoid temporary strings when setting TextMeshPro text
-        _commonPointsText.text = commonPoints.ToString();
- // Avoid temporary strings when setting TextMeshPro text
-        _uncommonPointsText.text = uncommonPoints.ToString();
-        _rarePointsText.text = rarePoints.ToString();
-    }
+//     public void UpdatePointsText (int commonPoints, int uncommonPoints, int rarePoints)
+//     {
+//         // Update all of the text.
+//  // Avoid temporary strings when setting TextMeshPro text
+//         _commonPointsText.text = commonPoints.ToString();
+//  // Avoid temporary strings when setting TextMeshPro text
+//         _uncommonPointsText.text = uncommonPoints.ToString();
+//         _rarePointsText.text = rarePoints.ToString();
+//     }
 
     // ------------------------------------------------------------------------
     public void UpdateTimerText (float timeLeft)

@@ -57,7 +57,7 @@ public class GameController : MonoBehaviour
         _commonPoints = 0;
         _uncommonPoints = 0;
         _rarePoints = 0;
-        _hud.UpdatePointsText(_commonPoints, _uncommonPoints, _rarePoints);
+        // _hud.UpdatePointsText(_commonPoints, _uncommonPoints, _rarePoints);
 
         _timeRemaining = _maxTimeSeconds;
         _hud.UpdateTimerText(_timeRemaining);
@@ -115,6 +115,6 @@ public class GameController : MonoBehaviour
 
         // Tell the HUD what item was kicked, and how many points we now have.
         _hud.KickedItem(kickable);
-        _hud.UpdatePointsText(_commonPoints, _uncommonPoints, _rarePoints);        
+        // _hud.UpdatePointsText(_commonPoints, _uncommonPoints, _rarePoints);        
     }
 }

@@ -14,7 +14,7 @@ ToDO
 1. Nikolai: Player movement is a bit glitchy. And the level is short but challenging. I tired many times to get on the left platform from here but I can't. The game objective is very clear through. I also like the checklist you did. The cat often get stuck while moving. It could stuck while moving horizontally or when it bounce a wall. I suppose it is a collider problem.
 
 #### Report 2
-TODO.
+1. Amani: Everything appears to be working fine. The only bug I noticed is that the animations play really fast.
 
 ### Milestone 2
 #### Report 1

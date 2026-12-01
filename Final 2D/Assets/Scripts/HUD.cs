@@ -12,6 +12,10 @@ public class HUD : MonoBehaviour
     [SerializeField] private TMP_Text _rarePointsText;
     [SerializeField] private TMP_Text _timerText;
 
+    private string _commonPointsu = "Common: ";
+    private string _uncommonPointsu = "Uncommon: ";
+    private string _rarePointsu = "Rare: ";
+
     private List<ChecklistItemUI> _checklistItems;
 
     // ------------------------------------------------------------------------
@@ -53,10 +57,10 @@ public class HUD : MonoBehaviour
     {
         // Update all of the text.
  // Avoid temporary strings when setting TextMeshPro text
-        _commonPointsText.text = commonPoints.ToString();
+        _commonPointsText.text = _commonPointsu + commonPoints.ToString();
  // Avoid temporary strings when setting TextMeshPro text
-        _uncommonPointsText.text = uncommonPoints.ToString();
-        _rarePointsText.text = rarePoints.ToString();
+        _uncommonPointsText.text = _uncommonPointsu + uncommonPoints.ToString();
+        _rarePointsText.text = _rarePointsu + rarePoints.ToString();
     }
 
     // ------------------------------------------------------------------------
